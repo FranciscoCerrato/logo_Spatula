@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPATULA</title>
+
+  <!-- Fuente Chela One -->
+  <link href="https://fonts.googleapis.com/css2?family=Chela+One&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    h1 {
+      font-family: 'Chela One', cursive;
+      color: #00D77B;
+      font-size: 96px;
+      letter-spacing: 2px;
+      text-align: center;
+      margin: 0;
+      user-select: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>SPATULA</h1>
+</body>
+</html>
